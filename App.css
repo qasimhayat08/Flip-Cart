@@ -1,0 +1,628 @@
+*{
+    margin: 0px;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "inter";
+}
+
+.top-header{
+    width: 100%;
+    border-radius: 0 0 0 0;
+    background: linear-gradient(#56ADFF, #DEEFFF, #DEEFFF);
+    padding: 37px 10px 0px 10px
+
+}
+
+.btn-header{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    gap: 20px !important;
+}
+
+.company-name{
+        padding: 14px;
+        gap: 15px !important;
+        border-radius: 10px;
+        border: 1px solid transparent;
+        gap: 10px !important;
+        display: flex;
+        background-color: #FFE51F;
+}
+.company-name span{
+    font-size: 25px !important;
+    font-weight: 700;
+    line-height: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.company-name i{
+    font-size: 20px !important;
+    color: #4E6C93;
+}
+
+.location-header{
+    padding: 15px 0px !important;
+
+}
+
+.travel{
+     padding: 14px 20px;
+        gap: 15px !important;
+        border-radius: 10px;
+        border: 1px solid transparent;
+        gap: 10px !important;
+        display: flex;
+        background-color: #fffffffa;
+
+
+}
+
+.travel i{
+    font-size: 20px !important;
+    color: #FF7E5C;
+
+} 
+
+.travel span{
+    font-size: 25px !important;
+    font-weight: 700;
+    line-height: 30px;
+    color: rgb(0, 0, 0);
+
+} 
+
+
+
+.location-header{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    height: 80px;
+    align-content: end;
+    gap: 30px !important;
+}
+
+
+.not-found{
+    display: flex;
+    gap: 10px !important;
+}
+
+.not-found i{
+    color: #333;
+    font-size: 20px;
+    font-weight: 700;
+}
+.not-found span{
+    font-size: 20px !important;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+
+
+.founded{
+    display: flex;
+    gap: 10px !important;
+}
+
+.founded i{
+    color: #1254E7;
+    font-size: 20px;
+    font-weight: 700;
+}
+.founded span{
+    font-size: 20px !important;
+    font-weight: 700;
+    line-height: 20px;
+    color: #1254E7;
+}
+
+
+
+/* main */
+
+
+.carousel img{
+  height: 224px;
+  object-fit: cover;
+  border-radius: 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+#carouselExample{
+       padding: 80px 40px
+}
+
+
+
+
+.carousel{
+    position: relative;
+}
+
+.carousel-control-prev,
+.carousel-control-next{
+    width: 50px;
+    height: 50px;
+    background: rgba(0,0,0,0.6);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.carousel-control-prev{
+    left: 20px;
+}
+
+.carousel-control-next{
+    right: 20px;
+}
+
+.carousel:hover .carousel-control-prev,
+.carousel:hover .carousel-control-next{
+    opacity: 1;
+}
+
+.carousel img{
+    border-radius: 12px;
+    transition: 0.4s;
+    cursor: pointer;
+    height: 224px;
+}
+
+
+
+
+
+
+
+
+
+/* slider 2 */
+
+.main-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.main-section .slider-main-section h2{
+            font-family: inter_semi_bold, fallback-inter_semi_bold, Arial, sans-serif;
+        font-size: 40px;
+        letter-spacing: -.02px;
+        line-height: 30px;
+        color: #fff;
+        text-align: left;
+        padding-left: 20px;
+
+}
+
+.slider-main-section{
+    padding: 58px 5px 6px 5px;
+    background: linear-gradient(to bottom, #036647, #22A67D);
+    width: 95% !important;
+    border-radius: 30px;
+}
+
+
+
+.card{
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  align-items: self-start;
+  text-align: left;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img{
+    height: 187px;
+    object-fit: cover;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/*  */
+
+
+.main-section-third{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.main-section-third .slider-main-section-third h2{
+            font-family: inter_semi_bold, fallback-inter_semi_bold, Arial, sans-serif;
+        font-size: 30px;
+        letter-spacing: -.02px;
+        line-height: 30px;
+        color: #000000;
+        text-align: left;
+        padding-left: 20px;
+
+}
+
+
+.slider-main-section-third{
+    padding: 58px 5px 6px 5px;
+  background: linear-gradient(to bottom, #F3FF1C, #FAFF90);
+    width: 95% !important;
+    border-radius: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.summer-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+}
+.summer-slider {
+    width: 95%;
+    background: linear-gradient(180deg, #026446 0%, #22A67D 100%);
+    padding: 34px 20px 0;
+    border-radius: 50px;
+}
+
+
+
+
+
+
+.trends-wrapper{
+    width: 95%;
+    margin: 0 auto;   /* center align */
+    background: linear-gradient(90deg, #F7FF00, #FFE600);
+    padding: 36px 15px 10px 15px;
+    border-radius: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Cards row */
+.trends-container{
+    display: flex;
+    justify-content: center;  /* center items */
+    gap: 20px;
+    overflow-x: auto;
+    text-align: center;
+}
+
+/* Image full width */
+.trend-card img{
+    width: 100%;
+    height: 187px;
+    object-fit: cover;
+    border-radius: 10px;
+    border-radius: 20px;
+}
+
+.trend-card{
+    border: 5px solid white;
+    border-radius: 20px;
+}
+
+.trend-card p{
+    margin-top: 20px;
+    background-color: white !important;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+
+
+
+
+
+
+
+
+/* footer */
+/* Main Footer Main Container */
+.flipkart-styled-footer {
+    background-color: #212121; /* Matte Dark theme background color */
+    padding: 40px 0 20px 0;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 12px;
+    color: #fff;
+    width: 100%;
+}
+
+/* Grid Layout for Top Links and Address Blocks */
+.footer-top-grid {
+    max-width: 1408px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) 1.2fr 1.2fr;
+    gap: 25px;
+    padding: 0 20px 40px 20px;
+}
+
+/* Common Styles for Columns */
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column h3 {
+    color: #878787; /* Soft grey text for headers */
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0 0 12px 0;
+    text-transform: uppercase;
+}
+
+.footer-column a {
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 7px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+/* Address Card & Content Blocks */
+.address-column p {
+    color: #fff;
+    line-height: 1.5;
+    margin: 0;
+    font-weight: 400;
+}
+
+.address-column .phone-link {
+    color: #2874f0; /* Flipkart light blue highlight link color */
+    display: inline;
+    margin: 0;
+}
+
+/* Vertical Divider for Mail Section */
+.footer-column.border-left {
+    border-left: 1px solid #454d5e;
+    padding-left: 25px;
+}
+
+/* Social Media Row Settings */
+.social-icons-wrapper {
+    margin-top: 15px;
+}
+
+.social-title {
+    color: #878787;
+    display: block;
+    margin-bottom: 7px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    color: #fff;
+    background: #3a3a3a;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 10px;
+}
+
+/* Footer Bottom Bar Component styling */
+.footer-bottom-bar {
+    border-top: 1px solid #454d5e;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 25px 20px 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom-links {
+    display: flex;
+    gap: 25px;
+}
+
+.bottom-links a {
+    color: #fff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+
+.bottom-links span {
+    color: #ffa500; /* Subtle orange indicator icons tint */
+}
+
+.copyright-text {
+    color: #fff;
+    font-weight: 400;
+}
+
+/* Temporary styled layout boxes representing payment gateway labels */
+.payment-methods {
+    display: flex;
+    gap: 8px;
+}
+
+.payment-card-img {
+    background: #3a3a3a;
+    padding: 4px 8px;
+    border-radius: 2px;
+    font-size: 10px;
+    color: #ccc;
+    font-weight: bold;
+}
+
+/* Tablet and Small Screens Adjustments */
+@media (max-width: 1024px) {
+    .footer-top-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px;
+    }
+    .footer-column.border-left {
+        border-left: none;
+        padding-left: 0;
+    }
+    .footer-bottom-bar {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-top-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .bottom-links {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Main Wrapper */
+.rOWPP0 {
+  width: 100%;
+  background: #f5f7fb;
+  padding: 40px 0px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Content Box */
+.a4jtpw {
+  width: 100%;
+  background: #ffffff;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  line-height: 1.7;
+  color: #333;
+}
+
+/* Headings */
+.a4jtpw h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #000000;
+  font-weight: 700;
+}
+
+.a4jtpw h2 {
+  font-size: 24px;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  color: #1f2937;
+  border-left: 5px solid #000000;
+  padding-left: 10px;
+}
+
+.a4jtpw h3 {
+  font-size: 20px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+/* Paragraphs */
+.a4jtpw p {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #4b5563;
+}
+
+/* Links */
+.a4jtpw a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.a4jtpw a:hover {
+  text-decoration: underline;
+}
+
+/* Lists */
+.a4jtpw ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.a4jtpw ul li {
+  margin-bottom: 8px;
+  color: #4b5563;
+  position: relative;
+}
+
+.a4jtpw ul li::before {
+  content: "✔";
+  color: #000000;
+  margin-right: 8px;
+}
+
+/* Strong text */
+.a4jtpw strong {
+  color: #111827;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .a4jtpw {
+    padding: 20px;
+  }
+
+  .a4jtpw h1 {
+    font-size: 24px;
+  }
+
+  .a4jtpw h2 {
+    font-size: 20px;
+  }
+
+  .a4jtpw h3 {
+    font-size: 18px;
+  }
+}
